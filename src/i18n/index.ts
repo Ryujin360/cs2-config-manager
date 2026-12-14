@@ -3,7 +3,7 @@ import { initReactI18next } from "react-i18next";
 
 import en from "./locales/en.json";
 import ptBR from "./locales/pt-BR.json";
-import ru from "./locales/ru.json";
+import ru from "./locales/ru";
 
 /**
  * i18n setup — pt-BR default, English fallback.
