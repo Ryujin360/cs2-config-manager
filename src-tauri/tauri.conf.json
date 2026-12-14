@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "CS2 Config Manager",
+  "productName": "GhostyVdom Launcher CFG",
   "version": "0.1.2",
   "identifier": "com.cs2configmanager.app",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "CS2 Config Manager",
+        "title": "GhostyVdom Launcher CFG",
         "width": 1280,
         "height": 800,
         "minWidth": 1024,
@@ -26,7 +26,9 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis"],
+    "targets": [
+      "nsis"
+    ],
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
