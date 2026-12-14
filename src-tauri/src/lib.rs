@@ -237,6 +237,15 @@ async fn diff_accounts(
     diff::diff_accounts(&state.data_dir, &a_id, &b_id)
 }
 
+/// Open the official storefront in the user's default browser. Only HTTPS URLs are accepted.
+#[tauri::command]
+async fn open_external_url(url: String) -> Result<(), String> {
+    if !url.starts_with("https://funpay.com/") {
+        return Err("Only the official GhostyVdom FunPay URL is allowed".into());
+    }
+    open::that_detached(url).map_err(|error| error.to_string())
+}
+
 /// Bytes do avatar local (`config/avatarcache`), `null` quando não existe.
 #[tauri::command]
 async fn get_avatar(
@@ -285,6 +294,7 @@ pub fn run() {
             diff_accounts,
             get_avatar,
             get_avatar_url,
+            open_external_url,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
