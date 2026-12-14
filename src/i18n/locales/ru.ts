@@ -13,9 +13,36 @@ const ru = {
     selectAccount: "Выберите аккаунт", accountFallback: "Аккаунт {{id}}"
   },
   shell: {
-    tagline: "CS2 CONFIG TOOLKIT", language: "Язык",
-    nav: { accounts: "Аккаунты", compare: "Сравнение" },
+    tagline: "CS2 CONFIG TOOLKIT", language: "Язык", navigation: "Навигация", personalization: "Персонализация",
+    nav: { overview: "Обзор", accounts: "Аккаунты", compare: "Сравнение", settings: "Оформление" },
     theme: { toggle: "Сменить тему", light: "Светлая", dark: "Тёмная" }
+  },
+  dashboard: {
+    eyebrow: "ВАШЕ ПРОСТРАНСТВО CS2", welcome: "Добро пожаловать в GhostyVdom",
+    subtitle: "Аккаунты Steam, настройки Counter-Strike 2 и инструменты конфигурации — в одном месте.",
+    refresh: "Обновить", heroBadge: "ЦЕНТР УПРАВЛЕНИЯ КОНФИГАМИ", heroTitle: "Твои конфиги. Твои аккаунты. Твой контроль.",
+    heroText: "Управляй профилями Steam, настраивай CS2 и переноси конфигурации между аккаунтами, сохраняя свои предпочтения.",
+    openAccounts: "Управление аккаунтами", compare: "Сравнить конфиги", accounts: "Аккаунты Steam",
+    accountsHint: "Профилей найдено на этом ПК", binds: "Бинды", bindsHint: "Всего найдено клавиш",
+    settings: "Параметры", settingsHint: "ConVars во всех профилях", storage: "Папка CS2",
+    storageHint: "Состояние папки конфигураций Steam", connected: "Подключена", notConnected: "Не найдена",
+    profileTitle: "Обзор аккаунта", profileSubtitle: "Последний активный профиль Steam на этом устройстве",
+    steamAccount: "Аккаунт Steam", openProfile: "Открыть профиль",
+    noAccounts: "Профили CS2 не найдены. Проверь папку Steam во вкладке «Аккаунты».",
+    lastUpdated: "Обновлено", quickActions: "Быстрые действия", manageAccounts: "Управление Steam-аккаунтами",
+    compareConfigs: "Сравнение конфигов", personalize: "Настроить лаунчер",
+    community: "БОНУС СООБЩЕСТВА", reviewTitle: "Оставь честный отзыв",
+    reviewText: "Расскажи другим игрокам, что понравилось, а что можно улучшить. После покупки за настоящий отзыв может быть доступен небольшой бонус.",
+    reviewNote: "Бонус не зависит от оценки в 5 звёзд или положительного отзыва — честное мнение приветствуется.",
+    store: "ОФИЦИАЛЬНЫЙ МАГАЗИН", storeText: "Перейди в официальный магазин GhostyVdom на FunPay, чтобы посмотреть предложения и связаться с продавцом.",
+    visitStore: "Открыть магазин GhostyVdom"
+  },
+  settings: {
+    eyebrow: "НАСТРОЙ ПОД СЕБЯ", title: "Внешний вид и настройки",
+    subtitle: "Выбери оформление и анимации. Настройки сохраняются на этом устройстве.",
+    colorTheme: "Полные темы интерфейса", colorThemeHint: "Меняется вся цветовая палитра приложения, а не только цвет акцента.",
+    appearance: "Режим отображения и анимации", appearanceHint: "Настрой базовую тему и плавность интерфейса.",
+    dark: "Тёмная тема", light: "Светлая тема", motionOn: "Анимации: включены", motionOff: "Анимации: выключены"
   },
   accounts: {
     ...en.accounts,
