@@ -12,6 +12,12 @@ function initialTheme(): Theme {
 let currentTheme: Theme = initialTheme();
 const listeners = new Set<() => void>();
 
+// Restore the complete GhostyVdom appearance before the first screen paints.
+if (typeof document !== "undefined") {
+  document.documentElement.dataset.skin = window.localStorage.getItem("ghostyvdom-theme") || "violet";
+  document.documentElement.classList.toggle("motion-off", window.localStorage.getItem("ghostyvdom-motion") === "off");
+}
+
 // Apply the persisted/default theme as soon as this module loads (dark by default).
 if (typeof document !== "undefined") {
   document.documentElement.classList.toggle("dark", currentTheme === "dark");

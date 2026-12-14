@@ -196,3 +196,75 @@ so the heavy `shadcn` CLI package is not needed as a dependency). */
 html {
   overscroll-behavior: none;
 }
+
+
+/* GhostyVdom visual identity layer — preserves existing component and page styles. */
+:root {
+  --brand-accent: #a52cff;
+  --brand-accent-soft: #a52cff22;
+}
+.ghosty-sidebar {
+  position: relative;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--sidebar) 93%, #170c20), var(--sidebar));
+  border-color: color-mix(in srgb, var(--border) 72%, var(--brand-accent) 28%);
+}
+.ghosty-mark {
+  background: linear-gradient(145deg, var(--brand-accent), color-mix(in srgb, var(--brand-accent) 55%, #160b20));
+  box-shadow: 0 0 24px color-mix(in srgb, var(--brand-accent) 32%, transparent);
+}
+.ghosty-nav {
+  border: 1px solid transparent;
+  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.ghosty-nav:hover {
+  background: color-mix(in srgb, var(--brand-accent) 9%, var(--sidebar));
+  border-color: color-mix(in srgb, var(--brand-accent) 28%, transparent);
+  transform: translateX(2px);
+}
+.ghosty-nav-active {
+  background: linear-gradient(100deg, color-mix(in srgb, var(--brand-accent) 22%, transparent), color-mix(in srgb, var(--brand-accent) 5%, transparent));
+  border-color: color-mix(in srgb, var(--brand-accent) 35%, transparent);
+  box-shadow: inset 3px 0 var(--brand-accent), 0 0 20px color-mix(in srgb, var(--brand-accent) 12%, transparent);
+}
+.ghosty-swatch { border: 2px solid transparent; outline: 1px solid color-mix(in srgb, var(--foreground) 25%, transparent); }
+.ghosty-swatch-active { outline: 2px solid var(--foreground); outline-offset: 2px; }
+.ghosty-store-link {
+  color: var(--foreground);
+  border: 1px solid color-mix(in srgb, var(--brand-accent) 35%, var(--border));
+  background: color-mix(in srgb, var(--brand-accent) 10%, var(--sidebar));
+  transition: all .2s ease;
+}
+.ghosty-store-link:hover {
+  transform: translateY(-1px);
+  background: color-mix(in srgb, var(--brand-accent) 18%, var(--sidebar));
+  box-shadow: 0 6px 22px color-mix(in srgb, var(--brand-accent) 15%, transparent);
+}
+button, a, [role="button"] { transition-duration: .2s; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+
+/* GhostyVdom full-surface theme palettes */
+html.dark[data-skin="violet"] { --background: oklch(0.13 0.025 292); --foreground: oklch(0.96 0.012 292); --card: oklch(0.18 0.03 292); --popover: oklch(0.18 0.03 292); --sidebar: oklch(0.155 0.028 292); --primary: oklch(0.68 0.24 300); --primary-foreground: oklch(0.99 0 0); --ring: oklch(0.68 0.24 300); --border: oklch(1 0 0 / 10%); --brand-accent: #a52cff; }
+html.dark[data-skin="ocean"] { --background: oklch(0.14 0.035 248); --foreground: oklch(0.96 0.012 230); --card: oklch(0.19 0.04 248); --popover: oklch(0.19 0.04 248); --sidebar: oklch(0.16 0.04 248); --primary: oklch(0.68 0.18 248); --primary-foreground: oklch(0.99 0 0); --ring: oklch(0.68 0.18 248); --border: oklch(1 0 0 / 10%); --brand-accent: #3987ff; }
+html.dark[data-skin="crimson"] { --background: oklch(0.14 0.03 350); --foreground: oklch(0.96 0.012 350); --card: oklch(0.19 0.04 350); --popover: oklch(0.19 0.04 350); --sidebar: oklch(0.16 0.035 350); --primary: oklch(0.68 0.2 5); --primary-foreground: oklch(0.99 0 0); --ring: oklch(0.68 0.2 5); --border: oklch(1 0 0 / 10%); --brand-accent: #ed527d; }
+html.dark[data-skin="emerald"] { --background: oklch(0.14 0.03 170); --foreground: oklch(0.96 0.012 170); --card: oklch(0.19 0.035 170); --popover: oklch(0.19 0.035 170); --sidebar: oklch(0.16 0.035 170); --primary: oklch(0.7 0.16 165); --primary-foreground: oklch(0.12 0.02 170); --ring: oklch(0.7 0.16 165); --border: oklch(1 0 0 / 10%); --brand-accent: #20b889; }
+html.dark[data-skin="amber"] { --background: oklch(0.15 0.025 75); --foreground: oklch(0.97 0.015 80); --card: oklch(0.2 0.03 75); --popover: oklch(0.2 0.03 75); --sidebar: oklch(0.17 0.03 75); --primary: oklch(0.78 0.16 75); --primary-foreground: oklch(0.18 0.03 75); --ring: oklch(0.78 0.16 75); --border: oklch(1 0 0 / 10%); --brand-accent: #e6a23c; }
+html[data-skin] { transition: background-color .35s ease, color .35s ease; }
+.ghosty-hero { background: radial-gradient(ellipse at 85% 10%, color-mix(in srgb, var(--brand-accent) 24%, transparent), transparent 48%), linear-gradient(125deg, color-mix(in srgb, var(--card) 96%, var(--brand-accent)), var(--card)); box-shadow: 0 18px 55px color-mix(in srgb, var(--brand-accent) 9%, transparent); }
+.ghosty-stat, .ghosty-panel { background: linear-gradient(145deg, color-mix(in srgb, var(--card) 98%, white), var(--card)); box-shadow: 0 10px 35px #00000012; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.ghosty-stat:hover, .ghosty-panel:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--brand-accent) 38%, var(--border)); box-shadow: 0 14px 38px color-mix(in srgb, var(--brand-accent) 9%, transparent); }
+.ghosty-action { display:flex; align-items:center; gap:.75rem; border:1px solid transparent; border-radius:.85rem; padding:.85rem .75rem; font-size:.875rem; transition:all .22s ease; }
+.ghosty-action:hover { background:color-mix(in srgb,var(--brand-accent) 9%,var(--card)); border-color:color-mix(in srgb,var(--brand-accent) 25%,var(--border)); transform:translateX(3px); }
+.ghosty-reward { background:linear-gradient(130deg,color-mix(in srgb,var(--brand-accent) 12%,var(--card)),var(--card)); border-color:color-mix(in srgb,var(--brand-accent) 25%,var(--border)); }
+.ghosty-nav-active { background:linear-gradient(100deg,color-mix(in srgb,var(--brand-accent) 22%,transparent),color-mix(in srgb,var(--brand-accent) 5%,transparent)); border-color:color-mix(in srgb,var(--brand-accent) 35%,transparent); box-shadow:inset 3px 0 var(--brand-accent),0 0 20px color-mix(in srgb,var(--brand-accent) 12%,transparent); }
+.ghosty-mark { background:linear-gradient(145deg,var(--brand-accent),color-mix(in srgb,var(--brand-accent) 55%,#160b20)); box-shadow:0 0 24px color-mix(in srgb,var(--brand-accent) 32%,transparent); }
+.motion-off *, .motion-off *::before, .motion-off *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+
+/* Light variants retain the selected hue while keeping text contrast readable. */
+html:not(.dark)[data-skin="violet"] { --primary: oklch(0.52 0.23 300); --ring: oklch(0.52 0.23 300); --sidebar-primary: oklch(0.52 0.23 300); --brand-accent: #8d22db; }
+html:not(.dark)[data-skin="ocean"] { --primary: oklch(0.52 0.18 248); --ring: oklch(0.52 0.18 248); --sidebar-primary: oklch(0.52 0.18 248); --brand-accent: #286bd6; }
+html:not(.dark)[data-skin="crimson"] { --primary: oklch(0.54 0.2 5); --ring: oklch(0.54 0.2 5); --sidebar-primary: oklch(0.54 0.2 5); --brand-accent: #d83e6a; }
+html:not(.dark)[data-skin="emerald"] { --primary: oklch(0.5 0.15 165); --ring: oklch(0.5 0.15 165); --sidebar-primary: oklch(0.5 0.15 165); --brand-accent: #168b69; }
+html:not(.dark)[data-skin="amber"] { --primary: oklch(0.58 0.15 75); --ring: oklch(0.58 0.15 75); --sidebar-primary: oklch(0.58 0.15 75); --brand-accent: #b97b1c; }

@@ -1,4 +1,14 @@
-# CS2 Config Manager
+# GhostyVdom Launcher CFG
+
+A GhostyVdom-branded edition of CS2 Config Manager. The original CS2 account/configuration engine is retained; this fork adds the GhostyVdom visual identity, persistent accent-color selection, Russian UI localization, and the official FunPay storefront link.
+
+**Brand / storefront:** [GhostyVdom on FunPay](https://funpay.com/users/5822711/)
+
+This project is derived from the upstream CS2 Config Manager and retains its MIT license and original copyright notice. See `LICENSE` for the applicable terms.
+
+---
+
+# CS2 Config Manager (upstream project)
 
 ![CS2 Config Manager — manage, compare and transfer configs across all your Steam accounts](.github/images/cs2cfg.png)
 
@@ -6,7 +16,7 @@ A free, open-source desktop app to manage Counter-Strike 2 configs across multip
 
 Built with **Tauri 2** (Rust backend) + **React 19 / Vite / Tailwind CSS v4** (frontend). Windows only (for now).
 
-**English** · [Português (BR)](README.pt-BR.md) · [Website](https://brunobach.github.io/cs2-config-manager/)
+**Русский** · **English** · [Português (BR)](README.pt-BR.md) · [Website](https://brunobach.github.io/cs2-config-manager/)
 
 ## Features
 
@@ -20,7 +30,7 @@ Built with **Tauri 2** (Rust backend) + **React 19 / Vite / Tailwind CSS v4** (f
 - **Jump to the cfg folder** — one click in the account ⋯ menu or profile header opens `userdata/<accountId>/730/local/cfg` in Explorer.
 - **Automatic backups** — every write operation (edit, transfer, restore) first snapshots the current files. Manual snapshots and one-click restore included.
 - **Steam Cloud warning** — the app detects when Steam/CS2 is running and warns you before writing (Steam Cloud can overwrite changes made while the game is open).
-- **i18n** — English and Português (Brasil), with more languages welcome.
+- **i18n** — Russian, English and Português (Brasil).
 
 ## Download
 

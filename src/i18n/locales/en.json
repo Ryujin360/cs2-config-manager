@@ -42,13 +42,17 @@
     "language": "Language",
     "nav": {
       "accounts": "Accounts",
-      "compare": "Compare"
+      "compare": "Compare",
+      "overview": "Overview",
+      "settings": "Appearance"
     },
     "theme": {
       "toggle": "Toggle theme",
       "light": "Light",
       "dark": "Dark"
-    }
+    },
+    "navigation": "Navigation",
+    "personalization": "Personalization"
   },
   "accounts": {
     "title": "Steam Accounts",
@@ -353,5 +357,56 @@
   },
   "screenshots": {
     "empty": "No CS2 screenshots found for this account. Take some in-game with F12 (Steam overlay)."
+  },
+  "dashboard": {
+    "eyebrow": "YOUR CS2 WORKSPACE",
+    "welcome": "Welcome to GhostyVdom",
+    "subtitle": "Your Counter-Strike 2 setup, Steam accounts and configuration tools — in one place.",
+    "refresh": "Refresh",
+    "heroBadge": "CONFIG CONTROL CENTER",
+    "heroTitle": "Your configs. Your accounts. Your control.",
+    "heroText": "Manage Steam profiles, fine-tune CS2 settings and move your setup between accounts without losing your preferences.",
+    "openAccounts": "Manage accounts",
+    "compare": "Compare configs",
+    "accounts": "Steam accounts",
+    "accountsHint": "Profiles detected on this PC",
+    "binds": "Binds",
+    "bindsHint": "Total key bindings found",
+    "settings": "Config values",
+    "settingsHint": "ConVars across detected profiles",
+    "storage": "CS2 storage",
+    "storageHint": "Steam configuration folder status",
+    "connected": "Connected",
+    "notConnected": "Not found",
+    "profileTitle": "Account overview",
+    "profileSubtitle": "Latest active Steam profile detected locally",
+    "steamAccount": "Steam account",
+    "openProfile": "Open profile",
+    "noAccounts": "No CS2 Steam profiles found yet. Check your Steam folder in Accounts.",
+    "lastUpdated": "Updated",
+    "quickActions": "Quick actions",
+    "manageAccounts": "Manage Steam accounts",
+    "compareConfigs": "Compare configurations",
+    "personalize": "Customize the launcher",
+    "community": "COMMUNITY BONUS",
+    "reviewTitle": "Share an honest review",
+    "reviewText": "Tell other players what works well and what could be better. A small bonus may be available for leaving genuine feedback after a purchase.",
+    "reviewNote": "The bonus does not depend on a 5-star rating or a positive review — honest feedback is welcome.",
+    "store": "OFFICIAL STORE",
+    "storeText": "Visit the official GhostyVdom store on FunPay to see available offers and contact the seller.",
+    "visitStore": "Visit GhostyVdom store"
+  },
+  "settings": {
+    "eyebrow": "MAKE IT YOURS",
+    "title": "Appearance & settings",
+    "subtitle": "Choose the look and motion that feels right. Your preferences are saved on this device.",
+    "colorTheme": "Full interface themes",
+    "colorThemeHint": "Changes the entire application palette, not just the accent color.",
+    "appearance": "Display and motion",
+    "appearanceHint": "Set the base appearance and interface animation.",
+    "dark": "Dark mode",
+    "light": "Light mode",
+    "motionOn": "Animations: on",
+    "motionOff": "Animations: off"
   }
 }
