@@ -3,6 +3,7 @@ import { initReactI18next } from "react-i18next";
 
 import en from "./locales/en.json";
 import ptBR from "./locales/pt-BR.json";
+import ru from "./locales/ru.json";
 
 /**
  * i18n setup — pt-BR default, English fallback.
@@ -16,8 +17,9 @@ import ptBR from "./locales/pt-BR.json";
  * `crosshair`, `binds`, `convars`, `files`, `backups`.
  */
 export const SUPPORTED_LANGUAGES = [
-  { code: "pt-BR", label: "Português (BR)" },
+  { code: "ru", label: "Русский" },
   { code: "en", label: "English" },
+  { code: "pt-BR", label: "Português (BR)" },
 ] as const;
 
 export type LanguageCode = (typeof SUPPORTED_LANGUAGES)[number]["code"];
@@ -32,13 +34,16 @@ function isLanguageCode(value: unknown): value is LanguageCode {
 function detectInitialLanguage(): LanguageCode {
   const stored = window.localStorage.getItem(STORAGE_KEY);
   if (isLanguageCode(stored)) return stored;
-  return navigator.language.toLowerCase().startsWith("pt") ? "pt-BR" : "en";
+  const browserLanguage = navigator.language.toLowerCase();
+  if (browserLanguage.startsWith("ru")) return "ru";
+  return browserLanguage.startsWith("pt") ? "pt-BR" : "en";
 }
 
 void i18n.use(initReactI18next).init({
   resources: {
     "pt-BR": { translation: ptBR },
     en: { translation: en },
+    ru: { translation: ru },
   },
   lng: detectInitialLanguage(),
   fallbackLng: "en",
